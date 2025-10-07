@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+    <item
+        android:id="@+id/facePacksFramgnetMenu"
+        android:ellipsize="marquee"
+        android:gravity="center|start"
+        android:icon="@drawable/face_pack_icon"
+        android:scrollHorizontally="true"
+        android:singleLine="true"
+        android:title="@string/face_packs" />
+
+    <item
+        android:id="@+id/faceSwapMagicFragment"
+        android:ellipsize="marquee"
+        android:gravity="center|start"
+        android:icon="@drawable/facemagic_b"
+        android:scrollHorizontally="true"
+        android:singleLine="true"
+        android:title="@string/face_magic" />
+
+    <item
+        android:id="@+id/videoFaceswapFragmet"
+        android:ellipsize="marquee"
+        android:gravity="center|start"
+        android:icon="@drawable/facemagic_b"
+        android:scrollHorizontally="true"
+        android:singleLine="true"
+        android:title="@string/video_swap" />
+
+
+</menu>

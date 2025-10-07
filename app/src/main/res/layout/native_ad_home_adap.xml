@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_alignParentBottom="true"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/_5sdp"
+    android:paddingBottom="@dimen/_5sdp"
+    android:visibility="visible"
+    app:layout_constraintBottom_toBottomOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintStart_toStartOf="parent">
+
+
+    <include
+        android:id="@+id/layoutShimmer"
+        layout="@layout/layout_loading_ads_native" />
+
+
+    <FrameLayout
+        android:id="@+id/nativeAdHomeAdap"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+
+
+    <TextView
+        android:id="@+id/saveHeadText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start|bottom"
+        android:ellipsize="marquee"
+        android:fontFamily="@font/nunito_bold"
+        android:layout_below="@+id/layoutShimmer"
+        android:gravity="start|center"
+        android:layout_marginTop="10dp"
+        android:scrollHorizontally="true"
+        android:singleLine="true"
+        android:text="#Face Swap"
+        android:textColor="#FFF"
+        android:textSize="18sp"
+        android:visibility="visible" />
+</RelativeLayout>
+
+
+

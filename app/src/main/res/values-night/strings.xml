@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accept_continue"><![CDATA[Accept & Continue]]></string>
+    <string name="explore">Explore</string>
+    <string name="face_magic">Face Magic</string>
+    <string name="ai_portraits">AI Portraits</string>
+    <string name="ai_avatars">AI Avatars</string>
+    <string name="do_you_want_exit_the_app">Do you want exit the app?</string>
+    <string name="face_swap">Face Swap</string>
+    <string name="avatars">Avatars</string>
+    <string name="videos">Videos</string>
+    <string name="welcome">Welcome</string>
+    <string name="faceswap_magic">FaceSwap Magic</string>
+    <string name="to">to</string>
+    <string name="by_continuing_you_accept_our_terms_amp_conditions_and_nacknowledge_receipt_of_our_privacy_policy"><![CDATA[By continuing, you accept our Terms & Conditions and \nacknowledge receipt of our Privacy Policy.]]></string>
+    <string name="save_image">Save Image</string>
+    <string name="saved_photo">Saved Photo</string>
+    <string name="make_ai_portrait">Make AI Portrait</string>
+    <string name="you_need_to_watch_an_ad_to_remove_watermark">You need to watch an Ad to remove watermark</string>
+    <string name="watch_ad">Watch Ad</string>
+    <string name="claim">Claim</string>
+    <string name="you_can_now_use_these_coins_to_access_premium_video_50">You can now use these coins to access premium video content</string>
+    <string name="you_need">You need</string>
+    <string name="get_rewarded_with_coins_by_swapping_your_avatar">Get rewarded with coins by swapping your avatar!</string>
+    <string name="are_you_sure_want_to_remove_image_permanently">Are you sure, want to remove image permanently ?</string>
+    <string name="remove">Remove</string>
+    <string name="unleash_creativity_with_face_swap">Unleash creativity with face-swap</string>
+    <string name="turn_your_photos_into_art">Turn your photos into art</string>
+    <string name="experience_the_artistry_of_ai_portrait">Experience the artistry of AI portrait</string>
+    <string name="best_we_can_get">Best we can get</string>
+    <string name="new_version_available">New Version Available</string>
+    <string name="update">Update</string>
+    <string name="close">Close</string>
+    <string name="we_are_updating_coins">We are updating coins</string>
+    <string name="get_pro">Get Pro</string>
+</resources>

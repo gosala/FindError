@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="GradientTextView">
+        <attr name="gradientColor1" format="color"/>
+        <attr name="gradientColor2" format="color"/>
+        <attr name="gradientTextSize" format="dimension"/>
+    </declare-styleable>
+
+    <declare-styleable name="LoadingGradientSpinner">
+        <attr name="firstColor" format="color" />
+        <attr name="secondColor" format="color" />
+        <attr name="thirdColor" format="color" />
+    </declare-styleable>
+
+        <declare-styleable name="BottomSheetCoordinatorLayout">
+            <attr name="appBarLayout" format="reference" />
+        </declare-styleable>
+
+
+</resources>

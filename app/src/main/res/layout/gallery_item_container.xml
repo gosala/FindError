@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/galleryRelativeLayout"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:nestedScrollingEnabled="true"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/saved"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginEnd="3dp">
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="0.0dip"
+            android:layout_height="0.0dip"
+            android:backgroundTint="#1E2027"
+            app:cardBackgroundColor="#1E2027"
+            app:cardCornerRadius="5dp"
+            app:cardElevation="0dp"
+            app:cardMaxElevation="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+
+            <ProgressBar
+                android:id="@+id/progress_bar"
+                style="?android:attr/progressBarStyleSmallTitle"
+                android:layout_width="15dp"
+                android:layout_height="15dp"
+                android:layout_above="@+id/quoteText"
+                android:layout_alignParentTop="true"
+                android:layout_centerInParent="true"
+                android:layout_gravity="center"
+                android:indeterminate="true"
+                android:indeterminateTint="#FFFFFF"
+                android:visibility="visible" />
+
+            <ImageView
+                android:id="@+id/imageView"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:nestedScrollingEnabled="true"
+                android:scaleType="centerCrop" />
+
+            <TextView
+                android:id="@+id/optionNameGallery"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_gravity="bottom"
+                android:layout_marginBottom="@dimen/_10sdp"
+                android:fontFamily="@font/nunito_semibold"
+                android:gravity="center"
+                android:paddingStart="5dp"
+                android:text=""
+                android:textColor="@color/white" />
+        </androidx.cardview.widget.CardView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:layout_width="20dp"
+        android:layout_marginTop="18dp"
+        android:layout_marginLeft="8dp"
+        android:visibility="gone"
+        android:id="@+id/chosenOne"
+        android:src="@drawable/right_tick"
+        android:layout_height="20dp"/>
+
+</RelativeLayout>

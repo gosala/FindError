@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "398230878863",
+    "project_id": "face-swap-magic-c58dd",
+    "storage_bucket": "face-swap-magic-c58dd.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:398230878863:android:40621c3c728a788b8d0efa",
+        "android_client_info": {
+          "package_name": "com.hangoverstudios.faceswap.ai.art.avatar.generator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyo9DCAlHXjMIfHpyVLN_mVcbyK_lbPaE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shareInterpolator="true">
+
+    <!-- Fade-in effect with smooth transition -->
+    <alpha
+        android:fromAlpha="0.0"
+        android:toAlpha="1.0"
+        android:duration="1200" />  <!-- Reduced duration -->
+
+    <!-- Smooth upward translation with anticipation effect -->
+    <translate
+        android:fromYDelta="90%"
+        android:toYDelta="0%"
+        android:duration="1600"
+    android:interpolator="@android:anim/anticipate_overshoot_interpolator" />
+
+    <!-- Subtle scale effect with bounce, coordinated with translate -->
+    <!--<scale
+        android:fromXScale="0.9"
+        android:toXScale="1.0"
+        android:fromYScale="0.9"
+        android:toYScale="1.0"
+        android:duration="1600"
+    android:interpolator="@android:anim/overshoot_interpolator"
+    android:pivotX="50%"
+    android:pivotY="50%" />-->
+
+</set>

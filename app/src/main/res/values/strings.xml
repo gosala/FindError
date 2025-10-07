@@ -1,0 +1,706 @@
+<resources>
+    <string name="app_name">Face Swap Magic</string>
+    <!-- TODO: Remove or change this placeholder text -->
+
+    <!--  Test Ad's -->
+  <!--  <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="admob_banner" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="admob_interstitial" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="admob_reward" translatable="false">ca-app-pub-3940256099942544/5224354917</string>
+    <string name="admob_native" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="admob_native_tut1" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="admob_native_tut2" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="admob_native_tut3" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="rewarded_interstitial" translatable="false">ca-app-pub-3940256099942544/5354046379</string>
+    <string name="small_native_ad" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="banner_ad_common_frag" translatable="false">ca-app-pub-3940256099942544/6300978111</string>-->
+
+    <string name="admob_appopenad" translatable="false">ca-app-pub-9569880823887785/4944012328</string>
+
+
+    <!--        OLD ADS FROM V29-->
+    <string name="admob_app_id" translatable="false">ca-app-pub-9569880823887785~2989829061</string>
+    <string name="collapcing_banner_ad" translatable="false">ca-app-pub-9569880823887785/7586128089</string>
+    <string name="admob_banner" translatable="false">ca-app-pub-9569880823887785/2238151458</string>
+    <string name="admob_interstitial" translatable="false">ca-app-pub-9569880823887785/7505762332</string>
+    <string name="admob_reward" translatable="false">ca-app-pub-9569880823887785/1699095400</string>
+    <string name="admob_native" translatable="false">ca-app-pub-9569880823887785/4672743101</string>
+    <string name="admob_native_tut1" translatable="false">ca-app-pub-9569880823887785/4672743101</string>
+    <string name="admob_native_tut2" translatable="false">ca-app-pub-9569880823887785/4672743101</string>
+    <string name="admob_native_tut3" translatable="false">ca-app-pub-9569880823887785/4672743101</string>
+    <string name="rewarded_interstitial" translatable="false">ca-app-pub-9569880823887785/1581074042</string>
+    <string name="small_native_ad" translatable="false">ca-app-pub-9569880823887785/5549245772</string>
+    <string name="banner_ad_common_frag" translatable="false">ca-app-pub-9569880823887785/9443672333</string>
+
+    <string name="facebook_app_id" translatable="false">2319684171710635</string>
+    <string name="facebook_client_token" translatable="false">d2afc81d77f825d6b87f7517d246e911</string>
+
+
+    <string-array name="couple_translations">
+        <item>Couple</item>
+        <item>युगल</item>
+        <item>Casal</item>
+        <item>Pareja</item>
+        <item>คู่รัก</item>
+        <item>زوجان</item>
+        <item>情侣</item>
+        <item>Paar</item>
+        <item>Pasangan</item>
+        <item>カップル</item>
+        <item>커플</item>
+        <item>Cặp Đôi</item>
+        <item>Couple</item>
+        <item>Coppia</item>
+        <item>情侶</item>
+        <item>Пара</item>
+        <item>Mag-asawa</item>
+        <item>זוג</item>
+        <item>Par</item>
+        <item>Par</item>
+        <item>Pari</item>
+        <item>Pár</item>
+        <item>Stel</item>
+        <item>Par</item>
+        <item>Para</item>
+        <item>جوڑا</item>
+        <item>যুগল</item>
+        <item>Pasangan</item>
+        <item>Çift</item>
+        <item>زوج</item>
+    </string-array>
+
+    <string name="coordinator_layout_bottom_sheet_behavior" translatable="false">biz.laenger.android.bscl.CoordinatorLayoutBottomSheetBehavior</string>
+    <string name="english" translatable="false">English (Default)</string>
+    <string name="arabic" translatable="false">العربية</string>
+    <string name="german" translatable="false">Deutsch</string>
+    <string name="spanish" translatable="false">Español</string>
+    <string name="filipino" translatable="false">Filipino</string>
+    <string name="french" translatable="false">Français</string>
+    <string name="hindi" translatable="false">हिंदी</string>
+    <string name="indonesian" translatable="false">Bahasa Indonesia</string>
+    <string name="italian" translatable="false">Italiano</string>
+    <string name="japanese" translatable="false">日本語</string>
+    <string name="korean" translatable="false">한국어</string>
+    <string name="portuguese" translatable="false">Português</string>
+    <string name="russian" translatable="false">Русский</string>
+    <string name="thai" translatable="false">ไทย</string>
+    <string name="vietnamese" translatable="false">Tiếng Việt</string>
+    <string name="hebrew" translatable="false">עברית</string>
+    <string name="danish" translatable="false">Dansk</string>
+    <string name="swedish" translatable="false">Svenska</string>
+    <string name="finnish" translatable="false">Suomi</string>
+    <string name="slovak" translatable="false">Slovenčina</string>
+    <string name="dutch" translatable="false">Nederlands</string>
+    <string name="norwegian" translatable="false">Norsk</string>
+    <string name="polish" translatable="false">Polski</string>
+    <string name="urdu" translatable="false">اردو</string>
+    <string name="bangla" translatable="false">বাংলা</string>
+    <string name="malay" translatable="false">Bahasa Melayu</string>
+    <string name="turkish" translatable="false">Türkçe</string>
+    <string name="chinese" translatable="false">中文</string>
+    <string name="chinese_taiwan" translatable="false">Chinese (Taiwan)</string>
+
+
+    <string name="notification_1">Transform your selfies instantly! Experience the magic of face swap with our innovative AI technology.</string>
+    <string name="notification_2">Upgrade your photo game with our seamless face swap functionality. Discover a new level of photo editing.</string>
+    <string name="notification_3">Instantly switch faces with friends or celebrities! Our face swap feature makes it fun and easy.</string>
+    <string name="notification_4">Unlock endless possibilities with our versatile face swap feature. Transform any face with ease.</string>
+    <string name="notification_5">Inject some fun into your photos with our interactive face swap feature. Explore the possibilities today!</string>
+    <string name="click_to_open">Click to Open</string>
+
+    <string name="nothToRestore">Nothing to Restore</string>
+    <string name="nothingToRestore">There is nothing to Restore.</string>
+    <string name="mailUs">Please Mail Us if there is a problem.</string>
+    <string name="no_creations">No Creations Yet</string>
+    <string name="superheros">Comic</string>
+    <string name="cartoon">Cartoon</string>
+    <string name="women">Women</string>
+    <string name="men">Men</string>
+    <string name="girl">Girl</string>
+    <string name="boy">Boy</string>
+    <string name="linkedin">Professional</string>
+    <string name="sketch">Headshot</string>
+    <string name="portrait">Portrait</string>
+    <string name="traditional">Traditional</string>
+    <string name="uploadText">Upload your best photos \n to get best results</string>
+    <string name="proText">Start your creative journey today. \n Transform your pictures into masterpiece</string>
+    <string name="fe1">Enhance picture quality with ai</string>
+    <string name="fe2">Access to premium content</string>
+    <string name="fe3">Watermark free images</string>
+    <string name="fe4">Export in high resolution</string>
+    <string name="week">/Week</string>
+    <string name="year">/Year</string>
+    <string name="price_continue">Continue</string>
+    <string name="renews_automatically_cancel_anytime">Renews automatically. Cancel anytime</string>
+    <string name="server_unavailable">Oops! Something went wrong.</string>
+    <string name="try_again">Please try again later</string>
+    <string name="confirm_delete">Confirm Delete ?</string>
+    <string name="are_you_sure">Are you sure, want to delete picture permanently ?</string>
+    <string name="s">Yes</string>
+    <string name="n">No</string>
+    <string name="Crop">Crop</string>
+    <string name="no_internet_connection">No Internet Connection</string>
+    <string name="you_re_offline_n_internet_is_off_turn_on_your_internet_to_continue">You\'re offline\n Internet is off - turn on your internet to continue.</string>
+    <string name="shared_element_transition_name">shared_image</string>
+    <string name="tutHead1">Welcome to The Gateway of</string>
+    <string name="tutHead2">Unleash your Imagination</string>
+    <string name="tutHead3">Tailor your AI Experience</string>
+    <string name="tutSub1">AI Creativity</string>
+    <string name="tutSub2">Transform ordinary photos into \nextraordinary masterpieces.</string>
+    <string name="tutSub3">Choose from variety of styles, effects and features.</string>
+    <string name="appbar_scrolling_view_behavior">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
+    <string name="watch_ad_text">Watch Ad to remove Watermark</string>
+    <string name="remove_watermark">Remove Watermark</string>
+    <string name="plsRateUs">Rate Us 5-star</string>
+    <string name="rateUs">Rate Us</string>
+    <string name="language">Language</string>
+    <string name="settings">Settings</string>
+    <string name="faceSwap">FaceSwap</string>
+    <string name="creations">Creations</string>
+    <string name="photoExample">Photo Example</string>
+    <string name="goodphotoExample">Good photo examples</string>
+    <string name="badphotoExample">Bad photo examples</string>
+    <string name="capOk">OK</string>
+    <string name="restore">Restore</string>
+    <string name="terms">Terms of service</string>
+    <string name="canc_any">Cancel anytime</string>
+    <string name="privacyPolicy">Privacy Policy</string>
+    <string name="processing">Processing.....</string>
+    <string name="processingText">Your artwork is being generated…</string>
+    <string name="result">Result</string>
+    <string name="saveToGal">Save To Gallery</string>
+    <string name="enhance">Download HD</string>
+    <string name="savedImage">Saved Picture</string>
+    <string name="shareText">Share on social media</string>
+    <string name="preview">Preview</string>
+    <string name="yourImage">Your Picture</string>
+    <string name="stylePicked">Style you picked</string>
+    <string name="generate">Generate your avatar</string>
+    <string name="goPro">Go Pro</string>
+    <string name="share">Share</string>
+    <string name="version">Version</string>
+    <string name="tutorial">Tutorial</string>
+    <string name="tryThis">Try this</string>
+    <string name="tryThisStyle">Try This Style</string>
+    <string name="createYourAvatar">Create your avatar</string>
+    <string name="tryPremium">Try Premium</string>
+    <string name="capOr">OR</string>
+    <string name="imageReady">The picture has been processed and is now ready.</string>
+    <string name="wait">Wait</string>
+    <string name="view">View</string>
+
+
+    <string name="notify">Explore</string>
+    <string name="image_is_processing">Picture processing is taking time.\nWe will notify you shortly.\nYou can explore other styles or wait until processing is done.</string>
+    <string name="watchAd">Watch Reward Ad</string>
+    <string name="imageNotSaved">Photo will not be saved \n Are you sure to go back?</string>
+    <string name="exitText">Do you want to Exit?</string>
+    <string name="exit">Exit</string>
+    <string name="cancel">Cancel</string>
+    <string name="addPhoto">Add Your Photo</string>
+    <string name="camera">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="moreThanOneFace">More than one face in Picture</string>
+    <string name="selectOneFace">Please select picture with one face</string>
+    <string name="noFace">No face found</string>
+    <string name="openSettings">Open Settings</string>
+    <string name="noThanks">No, Thanks</string>
+    <string name="aiMaster">Artificial\nBrilliance</string>
+    <string name="tryNow">Try Now</string>
+    <string name="savingImage">Saving..</string>
+    <string name="download_hd">Watch Ad to Download \nHD Picture</string>
+    <string name="faceIssue">Photo Not Identified</string>
+    <string name="faceIssue2">Please select Photo with proper face</string>
+    <string name="error1">Server is Busy at the moment</string>
+    <string name="error2">Please try again after some time</string>
+    <string name="watermarkText">Watermark</string>
+    <string name="replaceText">Replace</string>
+    <string name="saveText">Save</string>
+    <string name="modelText">Swap face with this model</string>
+    <string name="addYourImage">Add your photos</string>
+    <string name="termsText">Terms &amp; Conditions</string>
+    <string name="textForSub">Gain access to ad-free content by subscribing. Either watch a video to generate Picture.</string>
+    <string name="scrollText">Never miss a trend. You will get 5 new styles everyday.</string>
+    <string name="limitReachedHead">Daily Limit Reached</string>
+    <string name="unlimitedAccess">Go Pro for Unlimited Access</string>
+    <string name="seeAll">See All</string>
+
+    <string name="monthly">/Month</string>
+    <string name="filter">Filter by</string>
+    <string name="all">All</string>
+    <string name="apply">Apply</string>
+    <string name="applying_style">Applying Style</string>
+    <string name="saved_video">Saved Video</string>
+
+    <string name="introducing_coins">Coin Collection</string>
+    <string name="unlock_premium_content_with_coins">Unlock Premium Content with Coins</string>
+    <string name="did_you_know_you_can_earn_coins_by_swapping_images">Earn coins by swapping avatars.</string>
+    <string name="after_swapping_free_images_you_will_receive_some_coins">Each swap provides a coin reward for you.</string>
+    <string name="use_coins_to_access_premium_images_and_videos">Unlock premium content by earning coins through swaps.</string>
+    <string name="coinProgress">Enjoy free coins daily to accelerate your progress.</string>
+    <string name="tab_to_get_started_below_to_begin_earning_ncoins">Tap below to Get Started and begin earning coins today!</string>
+    <string name="get_started">Get Started</string>
+    <string name="daily_reward">Daily Reward</string>
+    <string name="come_back_every_day_to_get_better_rewards">Come back every day to get better rewards</string>
+    <string name="day_1">Day 1</string>
+    <string name="_10_coins">10 Coins</string>
+    <string name="day_2">Day 2</string>
+    <string name="day_3">Day 3</string>
+    <string name="day_4">Day 4</string>
+    <string name="day_5">Day 5</string>
+    <string name="day_6">Day 6</string>
+    <string name="day_7">Day 7</string>
+    <string name="day_8">Day 8</string>
+    <string name="day_9">Day 9</string>
+    <string name="purchase_coins">Purchase Coins</string>
+    <string name="_150_coins">150 Coins</string>
+    <string name="congratulations">Congratulations!</string>
+    <string name="you_ve_unlocked">You\'ve unlocked</string>
+    <string name="you_can_now_use_these_coins_to_access_premium_content">You can now use these coins to access premium content</string>
+    <string name="view_premium_content">View Premium Content</string>
+    <string name="continue_swapping">Continue Swapping</string>
+    <string name="unlock_premium_content">Unlock Premium Content</string>
+    <string name="this_images_requires">This content requires</string>
+    <string name="to_unlock">to unlock.</string>
+    <string name="do_you_want_to_proceed">Do you want to Proceed?</string>
+    <string name="unlock">Unlock</string>
+    <string name="insufficient_coins">Insufficient Coins</string>
+    <string name="opps_it_looks_like_you_don_t_have">Opps ! it looks like you don\'t have </string>
+    <string name="enough_coins_to_unlock_this_image_you_ve">enough coins to unlock this image you\'ve</string>
+    <string name="currently">currently</string>
+    <string name="in_your_wallet">in your wallet</string>
+    <string name="earn_more_coins">Earn More Coins</string>
+    <string name="tip">Tip :</string>
+    <string name="unlock_coins_instantly_by_completing_a_face_swap">Unlock coins instantly by completing a face swap!</string>
+    <string name="unlimited_coins_for_maximum_benefits">Unlimited Coins for Maximum Benefits!</string>
+    <string name="instant_results_every_time">Instant Results, Every Time!</string>
+    <string name="enhanced_outputs_at_lightning_speed">Enhanced Outputs at Lightning Speed!</string>
+    <string name="loading">Loading...</string>
+    <string name="please_wait">Please wait...</string>
+    <string name="we_are_updating_data">We are updating data</string>
+    <string name="earned">"Earned "</string>
+    <string name="coins_congrats">" coins—congrats!"</string>
+    <string name="each_swap_provides">"Each swap provides "</string>
+    <string name="coins_reward_for_you">" coins reward for you."</string>
+    <string name="coins1">" Coins"</string>
+    <string name="coins2">" Coins"</string>
+
+    <string name="got_it">Got it</string>
+    <string name="unlock_content_with">"Unlock content with "</string>
+    <string name="coins">" coins"</string>
+    <string name="you_can_now_use_these_coins_to_access_premium_video_content">You can now use these coins to access premium video content</string>
+    <string name="you_can_now_use_these_coins_to_access_premium_image_content">You can now use these coins to access premium image content</string>
+    <string name="use_pro_templates_without_coins">Ad free experience</string>
+    <string name="access_premium_content">Access Premium Content!</string>
+    <string name="each_image_swap_provides">"Each image swap provides "</string>
+    <string name="coin_reward_for_you_">" coin reward for you."</string>
+    <string name="you_ve_earned">You\'ve earned</string>
+    <string name="each_image_swap_provides_a_coin_reward_for_you">Each image swap provides a coin reward for you.</string>
+    <string name="congratulations_">🎉 Congratulations 🎉</string>
+    <string name="coin_info">Coin Info</string>
+    <string name="skip"><![CDATA[Skip]]></string>
+    <string name="weekly">Weekly</string>
+    <string name="yearly">Yearly</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="hey_there">Hey there!\n</string>
+    <string name="i_just_tried_faceswap_magic_and_it_s_amazing_you_can_swap_faces_create_fun_videos_and_much_more_check_it_out_and_have_some_fun">I just tried Faceswap Magic, and it\'s amazing! You can swap faces, create fun videos, and much more. Check it out and have some fun!\n</string>
+    <string name="download">"Download "</string>
+    <string name="accept_continue"><![CDATA[Accept & Continue]]></string>
+    <string name="explore">Explore</string>
+    <string name="face_magic">Face Magic</string>
+    <string name="ai_portraits">AI Portraits</string>
+    <string name="ai_avatars">AI Avatars</string>
+    <string name="do_you_want_exit_the_app">Do you want exit the app?</string>
+    <string name="face_swap">Face Swap</string>
+    <string name="avatars">Avatars</string>
+    <string name="videos">Videos</string>
+    <string name="welcome">Welcome</string>
+    <string name="faceswap_magic">FaceSwap Magic</string>
+    <string name="to"> to</string>
+    <string name="by_continuing_you_accept_our_terms_amp_conditions_and_nacknowledge_receipt_of_our_privacy_policy"><![CDATA[By continuing, you accept our Terms & Conditions and \nacknowledge receipt of our Privacy Policy.]]></string>
+    <string name="save_image">Save Image</string>
+    <string name="saved_photo">Saved Photo</string>
+    <string name="make_ai_portrait">Make AI Portrait</string>
+    <string name="you_need_to_watch_an_ad_to_remove_watermark">You need to watch an Ad to remove watermark</string>
+    <string name="watch_ad">Watch Ad</string>
+    <string name="claim">Claim</string>
+    <string name="you_can_now_use_these_coins_to_access_premium_video_50">You can now use these coins to access premium video content</string>
+    <string name="you_need">You need</string>
+    <string name="get_rewarded_with_coins_by_swapping_your_avatar">Get rewarded with coins by swapping your avatar!</string>
+    <string name="are_you_sure_want_to_remove_image_permanently">Are you sure, want to remove image permanently ?</string>
+    <string name="remove">Remove</string>
+    <string name="unleash_creativity_with_face_swap">Unleash creativity with face-swap</string>
+    <string name="turn_your_photos_into_art">Turn your photos into art</string>
+    <string name="experience_the_artistry_of_ai_portrait">Experience the artistry of AI portrait</string>
+    <string name="best_we_can_get">Best we can get</string>
+    <string name="new_version_available">New Version Available</string>
+    <string name="update">Update</string>
+    <string name="close">Close</string>
+    <string name="we_are_updating_coins">We are updating coins</string>
+    <string name="get_pro">Get Pro</string>
+    <string name="upgrade_to">Upgrade to</string>
+    <string name="faceswap_magic_pro">Faceswap Magic Pro</string>
+    <string name="frag_sub_con"><![CDATA[Enjoy all features & benefits \nwithout any restrictions]]></string>
+    <string name="my_coins">My Coins</string>
+    <string name="coin_store">Coin Store</string>
+
+    <string name="remaining">Remaining</string>
+    <string name="limited_trails">Limited Trails</string>
+    <string name="infinite">Infinite</string>
+    <string name="versions">Versions</string>
+    <string name="of_you_with_ai">of You With AI</string>
+    <string name="upgrade_to_premium">Upgrade to premium</string>
+    <string name="go_to_playstore">Go to Playstore</string>
+    <string name="monthly1">Monthly</string>
+    <string name="there_is_no_network_connection">There is no network connection.</string>
+    <string name="make_sure_you_are_connected_to_network">Make sure you are connected to network</string>
+    <string name="try_this_pack">Try this pack</string>
+    <string name="description_not_available">Description not available</string>
+    <string name="to_prevent_losing_your_images_save_them_before_exiting">To prevent losing your images, save them before exiting.</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="other">Other</string>
+    <string name="select_your_gender">Select your gender</string>
+    <string name="face_pack_result">Face Pack Result</string>
+    <string name="face_packs">Face Packs</string>
+    <string name="please_turn_off_private_dns_to_avoid_network_connectivity_issues">Please turn off Private DNS to avoid network connectivity issues.</string>
+    <string name="show">Show</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="opps_it_looks_like_you_don_t_have_enough">Opps ! it looks like you don\'t have enough</string>
+    <string name="coins_to_unlock_this_premium_content">coins to unlock this premium content.</string>
+    <string name="to_unlock_this_content">to unlock this content</string>
+    <string name="watch_reward_ad">Watch Reward Ad</string>
+    <string name="to_view_the_image">to view the image</string>
+    <string name="purchase_pack_to_nview_pro_content">Purchase pack to \nview pro content</string>
+    <string name="you_ve_reached_your_free_ai_avatar_limit_upgrade_to_premium_for_more">You\'ve reached your free AI avatar limit. Upgrade to premium for more.</string>
+    <string name="trending">Trending</string>
+    <string name="categoryname">Categoryname</string>
+    <string name="_10">10</string>
+    <string name="_0">0</string>
+    <string name="_100">100</string>
+    <string name="purchase_pack_at">"Purchase Pack at "</string>
+    <string name="watch_ad_to_generate_avatar">Watch Ad to generate avatar</string>
+    <string name="premium_packs">PREMIUM PACKS</string>
+    <string name="purchase_pack">Purchase pack</string>
+    <string name="premium">PREMIUM</string>
+    <string name="loading_ad">"Loading Ad "</string>
+    <string name="try_after_some_time">Try after some time</string>
+    <string name="try_after_some_time_1">Try after some time</string>
+    <string name="select_target_body_for_face_swap">Select target body for face swap</string>
+    <string name="select_body_photo">Select Body Photo</string>
+    <string name="upload">Upload</string>
+    <string name="upgrade_to_">UPGRADE TO</string>
+    <string name="follow_us_on">Follow us on</string>
+    <string name="open">OPEN</string>
+    <string name="free">Free</string>
+    <string name="google_play">Google Play</string>
+    <string name="please_add_at_least_one_photo">Please add at least one photo</string>
+    <string name="custom_face_swap">Custom Face Swap</string>
+    <string name="this_action_may_contain_ads">This action may contain ads.</string>
+    <string name="upload_any_image_to_swap">Upload any image to swap</string>
+    <string name="custom_face_swap_new">Custom Face Swap</string>
+    <string name="swap_face_now"><![CDATA[Swap Face Now >]]></string>
+    <string name="terms_conditions"><![CDATA[Terms & Conditions]]></string>
+    <string name="terms_conditions_new"><![CDATA[Terms & Conditions]]></string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="privacy_policy_new">Privacy Policy</string>
+    <string name="face_swap_magic_n">Face swap magic</string>
+    <string name="swap_your_face">Swap your face</string>
+    <string name="unlimited_custom_face_swaps">Unlimited custom face swaps</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="mail_us">Mail Us</string>
+    <string name="add_your_face_to_start">Add your face to start</string>
+
+    <string name="enjoy_unlimited_video_swaps">Enjoy Unlimited Video Swaps</string>
+    <string name="unlock_unlimited_custom_face_swaps">Unlock Unlimited Custom Face Swaps</string>
+    <string name="experience_ad_free_and_watermark_free_usage">Experience Ad-Free and Watermark-Free Usage</string>
+    <string name="gain_full_access_to_all_premium_content">Gain Full Access to All Premium Content</string>
+    <string name="time_to_bring_your_selfies_to_the_next_level">Time to bring your selfies to the next level!</string>
+    <string name="new_day_new_faces_let_s_swap">New day, new faces—let’s swap!</string>
+    <string name="ready_to_explore_more_fun_faces">Ready to explore more fun faces?</string>
+    <string name="turn_ordinary_photos_into_extraordinary_swaps">Turn Ordinary Photos into Extraordinary Swaps!</string>
+    <string name="transform_your_selfies_into_extraordinary">Transform your selfies into  extraordinary!</string>
+    <string name="unlock_a_world_of_face_swapping_fun_today">Unlock a world of face-swapping fun today!</string>
+    <string name="elevate_your_photo_game_with_our_face_swap_magic">Elevate your photo game with our face swap magic!</string>
+    <string name="discover_endless_possibilities_with_every_face_swap">Discover endless possibilities with every face swap!</string>
+    <string name="unleash_your_creativity_swap_faces_and_have_a_blast">Unleash your creativity—swap faces and have a blast!</string>
+    <string name="from_ordinary_to_extraordinary_the_face_swap_revolution">From ordinary to extraordinary the face swap revolution!</string>
+    <string name="take_your_selfies_to_new_heights_with_amazing_face_swaps">Take your selfies to new heights with amazing face swaps!</string>
+    <string name="get_ready_for_a_new_level_of_fun_with_face_swaps">Get ready for a new level of fun with face swaps!</string>
+    <string name="reimagine_your_photos_with_our_incredible_face_swap">Reimagine your photos with our incredible face swap!</string>
+    <string name="turn_your_images_into_playful_masterpieces">Turn your images into playful masterpieces!</string>
+    <string name="preparing_assets">Preparing assets...</string>
+    <string name="next">Next</string>
+    <string name="the_generated_avatar_voilates_our_community_guidelines_please_try_again_with_a_different_image">The generated avatar voilates our community guidelines. Please try again with a different image.</string>
+    <string name="our_apps">Our Apps</string>
+    <string name="unlock_more_experiences">Unlock More Experiences</string>
+    <string name="explore_amp_share"><![CDATA[Explore & Share]]></string>
+    <string name="help_amp_support"><![CDATA[Help & Support]]></string>
+    <string name="report_issue">Report Issue</string>
+    <string name="request_feature">Request Feature</string>
+    <string name="refund_policy">Refund Policy</string>
+    <string name="continue_tuto">Continue</string>
+    <string name="how_to_begin">How to Begin</string>
+    <string name="let_s_start">Let\'s Start</string>
+    <string name="select_avatar_to_swap">Select avatar to swap</string>
+    <string name="upload_photo_from_camera_or_gallery">Upload photo from camera or gallery</string>
+    <string name="select_photo_from_gallery">Select photo from gallery</string>
+    <string name="click_on_generate_button">Click on generate button</string>
+    <string name="wait_1">Wait.....</string>
+    <string name="you_will_get_result">You will get result</string>
+    <string name="see_all_1">See all</string>
+
+    <string name="you_re_missing_out_premium_members_can_use_this_feature_unlock_it_now">You\'re missing out! Premium members can use this feature—unlock it now!</string>
+    <string name="the_free_trial_is_complete_unlock_all_the_premium_features_and_content_by_subscribing_to_our_premium_plan">The free trial is complete! Unlock all the premium features and content by subscribing to our premium plan.</string>
+    <string name="free_trial">" Free Trial"</string>
+    <string name="try_premium_1">Try Premium</string>
+    <string name="detecting_face">Detecting Face...</string>
+    <string name="try_premium">Try Premium</string>
+    <string name="free_trial_1">" Free Trial"</string>
+    <string name="got_it_1">Got it!</string>
+
+    <string name="choose_language">Choose Language</string>
+    <string name="try_another">Try Another</string>
+    <string name="ad">(Ad)</string>
+    <string name="video_swap">Video Swap</string>
+    <string name="add_your_photo">Add your photo</string>
+    <string name="hello">Hello,\n\n</string>
+    <string name="i_hope_this_message_finds_you_well">I hope this message finds you well.\n\n</string>
+    <string name="i_am_writing_to_request_the_addition_of_a_new_language_in_your_application">"I am writing to request the addition of a new language in your application "</string>
+    <string name="requested_language">"Requested Language: "</string>
+    <string name="we_appreciate_your_attention_to_this_matter_and_look_forward_to_your_response">We appreciate your attention to this matter and look forward to your response.\n\n</string>
+    <string name="thank_you_for_your_support">Thank you for your support.\n\n</string>
+    <string name="best_regards">Best regards,\n</string>
+    <string name="choose_photo">Choose Photo</string>
+    <string name="try_demo">Try demo</string>
+    <string name="recently_used">Recently Used</string>
+    <string name="camera_roll">Camera Roll</string>
+    <string name="tips_for_quality_creations">Tips for quality creations</string>
+    <string name="photo_max_10mb">Photo : Max 10Mb</string>
+    <string name="good_photos">Good Photos</string>
+    <string name="single_face_less_occulusion_slight_movement">Single-Face, Less Occulusion, Slight Movement</string>
+    <string name="bad_examples">Bad Examples</string>
+    <string name="blurry_face_covered_side_face">Blurry, Face Covered, Side Face</string>
+    <string name="face_grouping">Face Grouping</string>
+    <string name="done">Done</string>
+    <string name="try_another_image">Try another image</string>
+    <string name="tip_find_the_image_that_best_captures_your_essence_select_one_image_to_swap_your_face">Tip : Find the image that best captures your essence\nSelect one image to swap your face</string>
+    <string name="click_to_change_photo">Click to change photo</string>
+    <string name="not_now_later">Not now, Later</string>
+    <string name="edit_image">Edit Image</string>
+    <string name="remove_bg">Remove BG</string>
+    <string name="stickers">Stickers</string>
+    <string name="add_text">Add Text</string>
+    <string name="add_background">Add Background</string>
+    <string name="remove_background">Remove Background</string>
+    <string name="removes_the_photo_background_completely">Removes the photo background completely</string>
+    <string name="stickerss">Stickers</string>
+    <string name="donee">Done</string>
+    <string name="enter_text_here">Enter text here</string>
+    <string name="change_bg">Change BG</string>
+    <string name="add_bg">Add BG</string>
+    <string name="edit">Edit</string>
+    <string name="save">Save</string>
+    <string name="couple">Couple</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="please_grant_storage_access_to_faceswap_magic_go_to_settings_faceswap_magic_permissions_storage"><![CDATA[Please grant storage access to FaceSwap Magic. Go to Settings > FaceSwap Magic > Permissions > Storage.]]></string>
+    <string name="oops_it_looks_like_we_don_t_have_permission_to_access_your_storage">Oops! It looks like we don\'t have permission to access your storage</string>
+    <string name="grant_gallery_permission">Grant Gallery Permission</string>
+    <string name="_1_free_trial">1 Free Trial</string>
+
+    <string name="tap_to_replace_the_image">Tap to replace the image</string>
+    <string name="future">Future</string>
+    <string name="baby">Baby</string>
+    <string name="coupleee">Couple</string>
+    <string name="face_swapss">Face Swap</string>
+    <string name="design">Design</string>
+    <string name="tatto">Tatto</string>
+    <string name="face">Face</string>
+    <string name="packsss">Packs</string>
+    <string name="fun_with_ai">#Fun with AI</string>
+    <string name="future_baby">Future Baby</string>
+    <string name="father_s_image">Father\'s Photo</string>
+    <string name="mother_s_image">Mother\'s Photo</string>
+    <string name="baby_gender">Baby Gender</string>
+    <string name="maleeee">Male</string>
+    <string name="femalee">Female</string>
+    <string name="share_pack_image">Share Pack Image</string>
+    <string name="click_next_to_save_the_language">Click next to save the language..</string>
+    <string name="please_add_both_parents_photo">Please add both parents photo</string>
+    <string name="camera_permission_denied">Camera permission denied</string>
+    <string name="gallery_permission_denied">Gallery permission denied</string>
+    <string name="camera_permission_denied_1">Camera permission denied</string>
+    <string name="gallery_permission_denied_2">Gallery permission denied</string>
+    <string name="successfully_restored">Successfully Restored</string>
+    <string name="select_any_one_of_the_plan">Select any one of the plan</string>
+    <string name="video_saved_successfully">Video Saved Successfully</string>
+    <string name="failed_to_access_storage">Failed to access storage</string>
+    <string name="not_supported_sharing">Not Supported Sharing</string>
+    <string name="couldn_t_save_image">Couldn\'t save Image</string>
+    <string name="please_rate_one_of_the_stars">Please rate one of the stars</string>
+    <string name="gmail_app_not_found">Gmail app not found..!</string>
+    <string name="whatsapp_not_installed">WhatsApp not installed</string>
+    <string name="facebook_not_installed">Facebook not installed</string>
+    <string name="please_turn_on_internet">Please turn on internet.</string>
+    <string name="face_detection_failed">Face detection failed</string>
+    <string name="failed_to_save_image">Failed to save image.</string>
+    <string name="no_image_to_save">No image to save.</string>
+    <string name="please_try_again_after_some_time">Please try again after some time.</string>
+    <string name="pack_photo_saved_successfully">Pack photo saved successfully</string>
+    <string name="image_path_is_invalid">Image path is invalid</string>
+    <string name="after_get_approved_mail_click_same_item">After get approved mail click same item</string>
+    <string name="pack_saved_successfully">Pack saved successfully</string>
+    <string name="please_rate_one_of_the_stars1">Please rate one of the stars</string>
+    <string name="face_pack">Face Pack</string>
+    <string name="your">Your</string>
+    <string name="unlock_a_world_of_creativity_with_every_pack">Unlock a world of creativity with every pack.</string>
+    <string name="congratulationsss">Congratulations!</string>
+    <string name="you_have_successfully_purchased_the_pack">You have successfully purchased the pack.</string>
+    <string name="view_collection">View Collection</string>
+    <string name="congratulationssss">Congratulations!</string>
+    <string name="you_have_successfully_purchased_the_packk">You have successfully purchased the pack.</string>
+    <string name="view_collectionn">View Collection</string>
+    <string name="purchase_failed">Purchase Failed</string>
+    <string name="unable_to_complete_the_purchase_give_it_another_try">Unable to complete the purchase. Give it another try!</string>
+    <string name="purchase_again">Purchase Again</string>
+    <string name="tatto_design">Tatto Design</string>
+    <string name="couple_face_swap">Couple Face Swap</string>
+    <string name="tattoo">Tattoo</string>
+    <string name="please_try_after_some_time">Please try after some time</string>
+    <string name="generatee">Generate</string>
+    <string name="generate_baby">Generate Baby</string>
+    <string name="remove_backgroundd">Remove Background</string>
+    <string name="remove_background_and_customize_with_a_new_one">Remove background and customize with a new one.</string>
+    <string name="this_may_take_few_seconds">This may take few seconds</string>
+    <string name="change_your_look_change_your_story">Change your look, change your story!</string>
+    <string name="change_your_look_change_your_storyy">Change your look, change your story!</string>
+    <string name="remove_background_and_customize_with_a_new_one_change">Change background and customize with a new one.</string>
+    <string name="no_face_found">No face found</string>
+    <string name="please_upload_an_image_with_a_face">Please upload an image with a face</string>
+    <string name="face_is_too_small">Face is too small</string>
+    <string name="please_upload_an_photo_with_a_clear_face_for_best_results_provide_a_close_up_with_a_close_face">Please upload an photo with a clear face.\nFor best results, provide a close-up with a close face.</string>
+    <string name="more_people_in_image">More people in image</string>
+    <string name="this_image_exceeds_the_limit_of_4_faces_please_upload_a_photo_with_4_people_or_fewer">This image exceeds the limit of 4 faces\nPlease upload a photo with 4 people or fewer.</string>
+    <string name="generateee">Generate</string>
+    <string name="endless_faces_one_tap_away">Endless Faces, One Tap Away!</string>
+    <string name="your_future_baby">Your Future Baby</string>
+    <string name="meet_you_future_baby_in_one_tap">Meet you future baby in one tap!</string>
+    <string name="video_will_not_be_saved_are_you_sure_to_go_back">Video will not be saved \n Are you sure to go back?</string>
+    <string name="enjoy_ad_free_ai_features_and_more">Enjoy ad-free AI features and more!</string>
+    <string name="go_premium">Go Premium</string>
+    <string name="single_tap_select_your_uploaded_photo">Single Tap : Select your uploaded photo\n</string>
+    <string name="double_tap_replace_your_uploaded_photo">Double Tap : Replace your uploaded photo</string>
+    <string name="apply1">Apply</string>
+    <string name="the_generated_avatar_has_been_successfully_saved_please_check_it_in_creations">The generated avatar has been successfully saved. Please check it in Creations.</string>
+    <string name="try_pro">Try Pro</string>
+    <string name="try_pro_1">Try Pro</string>
+    <string name="tip_quick_upload_photo">Tip : Quick Upload Photo</string>
+    <string name="single_tap">Single Tap :</string>
+    <string name="select_your_uploaded_photo"> Select your uploaded photo</string>
+    <string name="double_tap">Double Tap :</string>
+    <string name="replace_your_uploaded_photo"> Replace your uploaded photo</string>
+    <string name="stay_tuned_for_a_wave_of_creativity_nnew_templates_dropping_soon">Stay tuned for a wave of creativity!\nNew templates dropping soon!</string>
+    <string name="the_video_has_been_processed_and_is_now_ready">The video has been processed and is now ready.</string>
+    <string name="welcome_to">Welcome to</string>
+    <string name="photo_saved_to_your_gallery">PHOTO SAVED TO YOUR GALLERY</string>
+    <string name="share_your_hd_photo">Share your HD photo</string>
+    <string name="video_saved_to_your_gallery">Video SAVED TO YOUR GALLERY</string>
+    <string name="share_your_hd_video">Share your HD video</string>
+    <string name="suggested_swaps">#Suggested Swaps</string>
+    <string name="set_as_whatsapp_status">Set as whatsapp status</string>
+    <string name="set_as_wallpaper">Set as wallpaper</string>
+    <string name="discover_the_magic_of_face_swapping">✨ Discover the Magic of Face Swapping! ✨\n</string>
+    <string name="transform_your_selfies_into_something_extraordinary_with_the_face_swap_magic_app">Transform your selfies into something extraordinary with the Face Swap Magic App! 🎭\n\n</string>
+    <string name="swap_faces_effortlessly">🔄 Swap faces effortlessly\n</string>
+    <string name="create_ai_powered_avatars">🎨 Create AI-powered avatars\n</string>
+    <string name="unleash_your_creativity">🌟 Unleash your creativity\n\n</string>
+    <string name="try_it_now_and_join_the_fun">"Try it now and join the fun!\n👉 "</string>
+    <string name="download_hd_video">Download HD Video</string>
+    <string name="share_your_hd_video_1">Share your HD video</string>
+    <string name="download_hd_photo">Download HD Photo</string>
+
+    <string name="download_amp_share"><![CDATA[Download & Share]]></string>
+    <string name="share_amp_explore"><![CDATA[Share & Explore]]></string>
+    <string name="save_hd_photo">Save HD Photo</string>
+    <string name="save_hd_video">Save HD Video</string>
+    <string name="share_hd_video">Share HD Video</string>
+    <string name="ai_enhanced_photo_quality">AI-enhanced photo quality</string>
+    <string name="unlimited_face_and_video_swaps">Unlimited face and video swaps</string>
+    <string name="ad_free_experience">Ad-free experience</string>
+    <string name="full_premium_access">Full premium access</string>
+    <string name="faster_results">Faster results</string>
+    <string name="per_month">" per month"</string>
+    <string name="per_week">" per week"</string>
+    <string name="search_tags">Search tags</string>
+    <string name="language_not_found_request_your_preferred_language_for_future_updates">Language not found. Request your preferred language for future updates.</string>
+    <string name="request_language">Request Language</string>
+    <string name="per_week_1">per week</string>
+    <string name="per_week_2">per week</string>
+    <string name="you_can_cancel_your_subscription_at_any_time">You can cancel your subscription at any time</string>
+    <string name="hashtags">Hashtags</string>
+
+
+    <string name="generating_magic">Generating magic...</string>
+    <string name="pixels_taking_shape">Pixels taking shape...</string>
+    <string name="ai_is_painting">AI is painting...</string>
+    <string name="bringing_vision_to_life">Bringing vision to life...</string>
+    <string name="crafting_your_masterpiece">Crafting your masterpiece...</string>
+    <string name="smart_creativity_loading">Smart creativity loading...</string>
+    <string name="art_in_progress">Art in progress...</string>
+    <string name="unleashing_imagination">Unleashing imagination...</string>
+    <string name="almost_there">Almost there...</string>
+    <string name="creating_brilliance">Creating brilliance...</string>
+    <string name="sketching_innovation">Sketching innovation...</string>
+    <string name="shaping_perfection">Shaping perfection...</string>
+    <string name="building_beauty">Building beauty...</string>
+    <string name="ai_is_at_work">AI is at work...</string>
+    <string name="brushing_up_details">Brushing up details...</string>
+    <string name="crafting_creativity">Crafting creativity...</string>
+    <string name="transforming_ideas">Transforming ideas...</string>
+    <string name="imagination_in_motion">Imagination in motion...</string>
+    <string name="weaving_digital_magic">Weaving digital magic...</string>
+    <string name="masterpiece_loading">Masterpiece loading...</string>
+    <string name="ai_strokes_in_progress">AI strokes in progress...</string>
+    <string name="turning_data_into_art">Turning data into art...</string>
+    <string name="neural_networks_designing">Neural networks designing...</string>
+    <string name="shaping_digital_wonder">Shaping digital wonder...</string>
+    <string name="pixel_perfection_coming">Pixel perfection coming...</string>
+    <string name="almost_ready_to_reveal">Almost ready to reveal...</string>
+    <string name="crafting_perfection">Crafting perfection...</string>
+    <string name="ai_is_working_for_you">AI is working for you...</string>
+    <string name="ai_generated_beauty_unfolding">AI-generated beauty unfolding...</string>
+    <string name="btn_let">Let\'s Go</string>
+    <string name="error_msg">Sorry! Couldn\'t fetch Orders.</string>
+    <string name="btn_retry">Retry</string>
+    <string name="error_msg_no_internet">Not connected to internet</string>
+    <string name="error_msg_timeout">The server took too long to respond</string>
+    <string name="error_msg_unknown">An unexpected error occurred</string>
+    <string name="tap_to_reload">Tap to reload</string>
+    <string name="onboarding_slide1_title">Face Swap Magic</string>
+    <string name="onboarding_slide1_subtitle">Transform your face with one tap!</string>
+    <string name="onboarding_slide1_desc">Swap your face. Become anyone — celebrity, superhero, or
+        friend — with face swap magic!</string>
+    <string name="onboarding_slide2_title">AI Baby Generator</string>
+    <string name="onboarding_slide2_subtitle">What would your baby look like?</string>
+    <string name="onboarding_slide2_desc">Discover what your baby could look like. Generate your
+        baby’s face with just a tap using AI magic.</string>
+    <string name="onboarding_slide3_title">Video Face Swap</string>
+    <string name="onboarding_slide3_subtitle">Face Swap Video Magic</string>
+    <string name="onboarding_slide3_desc">See your face change in real-time. Watch your face
+        change and perform in videos with face swap video.</string>
+
+    <string name="onboarding_face_swap_title">Face Swap Magic</string>
+    <string name="onboarding_face_swap_subtitle">Transform your face with one tap</string>
+    <string name="onboarding_face_swap_description">Swap your face. Become anyone — celebrity, superhero, or friend — with face swap magic!</string>
+
+    <string name="onboarding_baby_generator_title">AI Baby Generator</string>
+    <string name="onboarding_baby_generator_subtitle">What would your baby look like?</string>
+    <string name="onboarding_baby_generator_description">Discover what your baby could look like. Generate your baby’s face with just a tap using AI magic.</string>
+
+    <string name="onboarding_video_swap_title">Video Face Swap</string>
+    <string name="onboarding_video_swap_subtitle">Face Swap Video Magic</string>
+    <string name="onboarding_video_swap_description">See your face change in real-time. Watch your face change and perform in videos with face swap video.</string>
+
+
+</resources>

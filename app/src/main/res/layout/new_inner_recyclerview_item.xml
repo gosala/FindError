@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/myCardView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginStart="3dp"
+    android:layout_marginTop="5dp"
+    android:layout_marginEnd="5dp"
+    android:layout_marginBottom="5dp"
+    app:cardBackgroundColor="@color/transparent"
+    app:cardMaxElevation="0dp"
+    app:cardElevation="0dp"
+    app:cardCornerRadius="10dp">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardView"
+            android:layout_width="0.0dp"
+            android:layout_height="0.0dp"
+            app:cardBackgroundColor="@color/transparent"
+            app:cardCornerRadius="10dp"
+            app:cardMaxElevation="0dp"
+            app:cardElevation="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintDimensionRatio="9:14"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.facebook.shimmer.ShimmerFrameLayout
+                android:id="@+id/shimmer_layout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:shimmer_base_alpha="1.0"
+                app:shimmer_base_color="@android:color/white"
+                app:shimmer_dropoff="0.5"
+                android:visibility="visible"
+                app:shimmer_duration="1700"
+                app:shimmer_highlight_alpha="0.1"
+                app:shimmer_highlight_color="@color/white"
+                app:shimmer_repeat_mode="restart">
+
+
+                <ImageView
+                    android:id="@+id/image_placeholder"
+                    android:layout_width="fill_parent"
+                    android:layout_height="fill_parent"
+                    android:background="#0E1825"
+                    android:scaleType="centerCrop" />
+
+            </com.facebook.shimmer.ShimmerFrameLayout>
+
+
+            <ImageView
+                android:id="@+id/inner_imageView"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:layout_gravity="top"
+                android:adjustViewBounds="true"
+                android:foregroundGravity="top"
+                android:scaleType="centerCrop"
+                android:visibility="visible" />
+
+            <ImageView
+                android:layout_width="fill_parent"
+                android:layout_height="100dp"
+                android:background="@drawable/black_shade_bottom"
+                android:layout_gravity="bottom"
+                android:adjustViewBounds="true"
+                android:foregroundGravity="top"
+                android:scaleType="centerCrop"
+                android:visibility="visible" />
+
+        </androidx.cardview.widget.CardView>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:layout_gravity="center|bottom"
+        android:adjustViewBounds="true"
+        android:baselineAlignBottom="true"
+        android:scaleType="centerCrop" />
+
+    <ImageView
+        android:id="@+id/newIcon1"
+        android:layout_width="25dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_margin="4dp"
+        android:adjustViewBounds="true"
+        android:scaleType="fitCenter"
+        android:src="@drawable/new_bedge"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/rewardIcon1"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_gravity="end"
+        android:layout_margin="6dp"
+        android:adjustViewBounds="true"
+        android:scaleType="fitCenter"
+        android:src="@drawable/rewad_ad_new"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/proIcon1"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_gravity="end"
+        android:layout_margin="4dp"
+        android:adjustViewBounds="true"
+        android:scaleType="fitCenter"
+        android:src="@drawable/pro_icon"
+        android:visibility="gone" />
+
+    <!--    </androidx.cardview.widget.CardView>-->
+
+</androidx.cardview.widget.CardView>

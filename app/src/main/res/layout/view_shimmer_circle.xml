@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@+id/proHome"
+    android:layout_width="40dp"
+    android:layout_height="40dp"
+    android:layout_gravity="center"
+    android:background="@drawable/pro_gradient_home"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:paddingTop="2dp"
+    android:paddingBottom="2dp"
+    android:visibility="visible"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <com.facebook.shimmer.ShimmerFrameLayout
+        android:id="@+id/shimmerLay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:shimmer_base_alpha="1.0"
+        app:shimmer_base_color="@android:color/white"
+        app:shimmer_dropoff="0.5"
+        app:shimmer_duration="1700"
+        app:shimmer_highlight_alpha="0.1"
+        app:shimmer_highlight_color="@color/white"
+        app:shimmer_repeat_mode="restart">
+
+        <ImageView
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:layout_gravity="center"
+            android:src="@drawable/pre_home_new_cicle"
+            android:visibility="visible"
+            tools:ignore="ContentDescription" />
+
+
+    </com.facebook.shimmer.ShimmerFrameLayout>
+
+
+</LinearLayout>

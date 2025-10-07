@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-files-path
+        name="external_files"
+        path="." />
+    <files-path
+        name="internal_sharing_image"
+        path="." />
+    <external-path
+        name="external_files"
+        path="." />
+    <files-path
+        name="Pictures/Faceswap/"
+        path="." />
+    <files-path
+        name="Pictures/FacePack/"
+        path="." />
+    <files-path
+        name="Movies/FSVideos/"
+        path="." />
+    <cache-path
+        name="cache_files"
+        path="." />
+    <files-path
+        name="files_path"
+        path="." />
+    <cache-path
+        name="cache"
+        path="." />
+
+    <cache-path
+        name="cache"
+        path="/" />
+
+</paths>

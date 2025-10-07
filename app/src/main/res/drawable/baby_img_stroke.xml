@@ -1,0 +1,24 @@
+<!-- res/drawable/modern_green_dotted_stroke.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="45"
+        android:centerColor="#66073059"
+        android:centerX="0.7"
+        android:centerY="0.8"
+        android:endColor="#CC073059"
+        android:startColor="#0B1D2E"
+        android:type="linear"
+        android:useLevel="false"/>
+
+    <stroke
+        android:width="2dp"
+        android:color="#661869AA"
+        android:dashWidth="5dp"
+        android:dashGap="4dp" />
+
+    <corners android:radius="20dp" />
+
+
+</shape>
+
+

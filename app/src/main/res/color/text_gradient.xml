@@ -1,0 +1,7 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/transparent">
+        <shape>
+            <gradient android:angle="45" android:endColor="#2ECC71" android:startColor="#F1C40F" />
+        </shape>
+    </item>
+</selector>

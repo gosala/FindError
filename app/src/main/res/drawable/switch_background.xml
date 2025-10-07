@@ -1,0 +1,16 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background when switch is checked -->
+    <item android:state_checked="true">
+        <shape>
+            <gradient android:endColor="#F1C40F" android:startColor="#2ECC71" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+    <!-- Default background -->
+    <item>
+        <shape>
+            <solid android:color="@color/bgColor" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+</selector>
